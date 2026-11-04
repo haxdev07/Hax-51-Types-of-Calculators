@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculate You'r Life (Hax)</title>
+<meta name="description" content="50+ free calculators: finance, EMI, SIP, health, land, daily life, education and math.">
+<meta name="theme-color" content="#05060f">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hax Calc">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grid-bg"></div>
+<header>
+  <div class="brand"><img src="icons/icon-192.png" alt="" width="40" height="40"><div><h1>Calculate You'r Life <span>(Hax)</span></h1><p>One place for every calculation in your life.</p></div></div>
+  <button id="install" hidden>Install app</button>
+</header>
+<main>
+  <input id="q" type="search" placeholder="Search a calculator: EMI, BMI, bigha, GST..." aria-label="Search calculators">
+  <nav id="chips" aria-label="Categories"></nav>
+  <p id="count"></p>
+  <section id="list"></section>
+</main>
+<div id="panel" hidden role="dialog" aria-modal="true">
+  <div class="sheet">
+    <div class="top"><h2 id="ptitle"></h2><button id="close" aria-label="Close">✕</button></div>
+    <div id="form"></div>
+    <div id="out" aria-live="polite"></div>
+  </div>
+</div>
+<div id="ios" hidden>On iPhone: tap Share, then “Add to Home Screen”.</div>
+<footer>Results are estimates for guidance. Check with your bank or advisor before big decisions.</footer>
+<script src="app.js"></script>
+</body>
+</html>
